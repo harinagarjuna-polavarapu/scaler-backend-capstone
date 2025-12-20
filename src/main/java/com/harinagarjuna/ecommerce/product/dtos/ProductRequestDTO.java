@@ -13,8 +13,10 @@ import lombok.Setter;
 public class ProductRequestDTO {
 
     @NotBlank
+    @Size(max = 100, message = "Name cannot exceed 100 characters")
     private String name;
 
+    @Size(max = 500, message = "Description cannot exceed 500 characters")
     private String description;
 
     @PositiveOrZero
